@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Koyya.ai Web App",
+    "url": "https://koyya.ai/",
+    "icon": "https://icons.duckduckgo.com/ip3/koyya.ai.ico",
+    "slug": "koyya-ai-web-app",
+    "status": "up",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
+    "time": 207,
+    "timeDay": 207,
+    "timeWeek": 207,
+    "timeMonth": 207,
+    "timeYear": 207,
+    "dailyMinutesDown": {}
+  },
+  {
+    "name": "Koyya Core API & Engine",
+    "url": "https://koyya.ai/api/config",
+    "icon": "https://icons.duckduckgo.com/ip3/koyya.ai.ico",
+    "slug": "koyya-core-api-and-engine",
+    "status": "up",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
+    "time": 111,
+    "timeDay": 111,
+    "timeWeek": 111,
+    "timeMonth": 111,
+    "timeYear": 111,
+    "dailyMinutesDown": {}
+  }
+]
